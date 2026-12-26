@@ -1,0 +1,4 @@
+.DS_Store
+
+# 页面只用 WebP，PNG 留档不提交
+img/**/*.png
